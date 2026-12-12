@@ -1,3 +1,9 @@
+## [1.3.3](https://github.com/Rudze/WEB-Portfolio-Personal-main/compare/v1.3.2...v1.3.3) (2026-12-12)
+
+### Bug Fixes
+
+* add Neko, FoodTracking and WishList projects, show NewLife first ([58ef3e8](https://github.com/Rudze/WEB-Portfolio-Personal-main/commit/58ef3e82479dfc151d176b0465a68e9e9373de6a))
+
 ## [1.3.2](https://github.com/Rudze/WEB-Portfolio-Personal-main/compare/v1.3.1...v1.3.2) (2026-11-27)
 
 ### Bug Fixes
